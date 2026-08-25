@@ -1,0 +1,2 @@
+# Path-to-SOC-Analyst-as-a-previous-student-athlete-ex-nursing-student-
+My name is Sarina Rozek. I am 30 years old,  a mother, and on the path to becoming a SOC Analyst. I have earned my Security+ in February, and currently am self-learning Cisco's Junior Cybersecurity Analyst path. This is my documented journey. The good, the bad, the confused. I want to work on my documentation on this journey. 
